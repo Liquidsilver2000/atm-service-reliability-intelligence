@@ -1,0 +1,7 @@
+flowchart LR
+  A[Seeded synthetic ATM sensor history] --> B[Chronological 70 / 30 split]
+  B --> C[Class-weighted logistic incident model]
+  C --> D[Later-period risk scores]
+  D --> E[Risk × synthetic access-impact ranking]
+  E --> F[Capacity-limited dispatch shortlist]
+  F --> G[Metrics and CSV downloads]
