@@ -23,6 +23,12 @@ See [architecture.mmd](assets/diagrams/architecture.mmd). The project uses Pytho
 
 ![Application screenshot](assets/screenshots/application.png)
 
+*Overview: synthetic ATM reliability controls, service KPIs, and representative telemetry.*
+
+![Telemetry exploration](assets/screenshots/02_analytical_workflow.png)
+
+*Telemetry exploration: examines the generated service-event distribution and reliability signals.*
+
 ## Repository structure
 
 `app.py` contains controls and visualizations; `src/model.py` simulates telemetry, evaluates a temporal holdout, and ranks candidates; `tests/` covers chronology and queue capacity; `docs/` contains data, technical, model-card, and user guides.
